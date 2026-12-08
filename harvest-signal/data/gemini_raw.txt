@@ -1,0 +1,1202 @@
+{
+  "analysis_date": "2027-01-01",
+  "festival": "Sankranti/Pongal 2027",
+  "target_states": [
+    "Andhra Pradesh",
+    "Telangana",
+    "Tamil Nadu",
+    "Kerala",
+    "Karnataka"
+  ],
+  "festival_dates": [
+    {
+      "state": "Andhra Pradesh",
+      "festival": "Bhogi / Sankranti / Kanuma",
+      "date": "14-01-2027 (Bhogi), 15-01-2027 (Sankranti/Pongal), 16-01-2027 (Kanuma)",
+      "evidence_source_ids": [
+        "S3"
+      ],
+      "verification_status": "Supported by Panchang/Almanac",
+      "explanation": "High Court judicial calendar lists Bhogi on Jan 14, Sankranti/Pongal on Jan 15, and Kanuma on Jan 16, 2027."
+    },
+    {
+      "state": "Telangana",
+      "festival": "Bhogi / Makara Sankranti / Kanuma",
+      "date": "14-01-2027 to 16-01-2027",
+      "evidence_source_ids": [
+        "S31",
+        "S32",
+        "S59"
+      ],
+      "verification_status": "Supported by Panchang/Almanac",
+      "explanation": "Panchang computations place the Sun's entry into Makara on the evening of Jan 14, with main observances on Jan 15, 2027."
+    },
+    {
+      "state": "Tamil Nadu",
+      "festival": "Bhogi / Thai Pongal / Mattu Pongal / Kaanum Pongal",
+      "date": "14-01-2027 to 17-01-2027",
+      "evidence_source_ids": [
+        "S1",
+        "S38",
+        "S39",
+        "S44"
+      ],
+      "verification_status": "Supported by Panchang/Almanac",
+      "explanation": "Astronomical data and festival guides set Bhogi on Jan 14, Thai Pongal on Jan 15, Mattu Pongal on Jan 16, and Kaanum Pongal on Jan 17, 2027."
+    },
+    {
+      "state": "Kerala",
+      "festival": "Makaravilakku / Temple Observances (Not regional Sankranti/Pongal harvest festival)",
+      "date": "Mid-January 2027",
+      "evidence_source_ids": [
+        "S47",
+        "S55"
+      ],
+      "verification_status": "Supported by Panchang/Almanac",
+      "explanation": "Kerala observes specific temple events like Makarajyothi/Makaravilakku in January, but statewide commercial Pongal/Sankranti celebrations are not standard outside localized immigrant/migrant associations."
+    },
+    {
+      "state": "Karnataka",
+      "festival": "Makara Sankranti / Suggi",
+      "date": "15-01-2027",
+      "evidence_source_ids": [
+        "S60",
+        "S61"
+      ],
+      "verification_status": "Official Government Confirmation",
+      "explanation": "Karnataka government holiday list and panchang records confirm Makara Sankranti on Friday, January 15, 2027."
+    }
+  ],
+  "business_regions": [],
+  "state_wise_analysis": [
+    {
+      "state": "Andhra Pradesh",
+      "major_festival_traditions": "Bhogi bonfires, intricate Muggulu (rangoli), Haridasu processions, and traditional kite flying.",
+      "important_celebrations": "Four-day extended festival window (Bhogi, Pedda Pandaga, Kanuma, Mukkanuma) emphasizing family reunions and rural festivities.",
+      "traditional_foods": "Pongali, ariselu, garelu, and sweets prepared with newly harvested rice, jaggery, and sesame.",
+      "agricultural_connections": "Expresses gratitude to nature, cattle, and the Sun God following the paddy and sugarcane harvest.",
+      "local_cultural_activities": "Cockfights (where legally/traditionally practiced), bull decor on Kanuma, and cultural gatherings.",
+      "relevant_source_ids": [
+        "S3",
+        "S9",
+        "S10",
+        "S31"
+      ],
+      "evidence_limitations": "Evidence describes traditional practices and holiday scheduling but lacks direct 2027 sales or commercial growth metrics."
+    },
+    {
+      "state": "Telangana",
+      "major_festival_traditions": "Bhogi mantalu (bonfires), colourful doorstep muggulu, and kite flying.",
+      "important_celebrations": "Celebrated over three to four days starting with Bhogi through Kanuma, focusing on ancestral reverence and nature worship.",
+      "traditional_foods": "Sesame-jaggery preparations, sakkarai pongal, and traditional festive snacks.",
+      "agricultural_connections": "Celebration of the winter harvest and the northward transition of the sun (Uttarayanam).",
+      "local_cultural_activities": "Rural folk arts, Haridasu visits, and community feasts.",
+      "relevant_source_ids": [
+        "S21",
+        "S31",
+        "S32"
+      ],
+      "evidence_limitations": "Sources focus on cultural calendars and religious significance rather than quantifiable retail or economic performance."
+    },
+    {
+      "state": "Tamil Nadu",
+      "major_festival_traditions": "Kolam drawing, boiling over of new rice in clay pots shouting 'Pongalo Pongal', and cattle veneration.",
+      "important_celebrations": "Four-day Thai Pongal festival comprising Bhogi, Thai Pongal, Mattu Pongal, and Kaanum Pongal.",
+      "traditional_foods": "Sakkarai pongal and ven pongal cooked outdoors using freshly harvested rice, milk, jaggery, and ghee.",
+      "agricultural_connections": "Uzhavar Thirunal (Farmers' Festival) dedicated to honoring farmers, cattle, and natural elements.",
+      "local_cultural_activities": "Jallikattu bull-taming events in districts near Madurai (e.g., Alanganallur, Avaniyapuram) and family outings.",
+      "relevant_source_ids": [
+        "S1",
+        "S38",
+        "S39",
+        "S44"
+      ],
+      "evidence_limitations": "Detailed ritual descriptions are available, but specific 2027 commercial revenue or volume data are absent."
+    },
+    {
+      "state": "Kerala",
+      "major_festival_traditions": "Observance of temple festivals (e.g., Makaravilakku) rather than traditional agrarian harvest celebrations like Pongal.",
+      "important_celebrations": "Pilgrimage seasons and temple rituals aligning with mid-January astronomical shifts.",
+      "traditional_foods": "Standard regional cuisine; specific festival sweets are localized to immigrant communities.",
+      "agricultural_connections": "Primary harvest and major cultural focus in Kerala centers around Onam rather than Sankranti/Pongal.",
+      "local_cultural_activities": "Temple processions and seasonal cultural programs.",
+      "relevant_source_ids": [
+        "S47",
+        "S55"
+      ],
+      "evidence_limitations": "General tourism calendar items do not constitute evidence of statewide Pongal economic activity."
+    },
+    {
+      "state": "Karnataka",
+      "major_festival_traditions": "Ellu Birodhu ritual, exchange of Ellu Bella, and lighting bonfires.",
+      "important_celebrations": "Suggi / Makara Sankramana marked by neighborhood visits and cattle decoration.",
+      "traditional_foods": "Ellu bella (mix of sesame, jaggery, dry coconut, peanuts, fried gram), sakkare achchu, and ellu holige.",
+      "agricultural_connections": "Harvest thanksgiving celebrating crop yield and sharing sweetness.",
+      "local_cultural_activities": "Kite flying and community sweet sharing.",
+      "relevant_source_ids": [
+        "S60",
+        "S70"
+      ],
+      "evidence_limitations": "Descriptive culinary and ritual traditions are well documented, but empirical business performance indicators for 2027 are lacking."
+    }
+  ],
+  "cultural_insights": [
+    {
+      "category": "Harvest Significance",
+      "description": "Mid-January marks the solar transition into Capricorn (Uttarayana), serving as a pan-Indian agricultural thanksgiving with distinct regional nomenclature (Pongal, Sankranti, Suggi, Lohri, Bihu)."
+    },
+    {
+      "category": "Shared Culinary Roots",
+      "description": "A unifying element across South Indian celebrations is the use of newly harvested grains, sugarcane, sesame, and jaggery to prepare celebratory dishes like Pongal and Ellu Bella."
+    }
+  ],
+  "sentiment_summary": {
+    "overall_sentiment": "Insufficient Evidence",
+    "overall_confidence": "Low",
+    "state_wise_sentiment": [
+      {
+        "state": "Andhra Pradesh",
+        "sentiment": "Insufficient Evidence",
+        "confidence": "Low",
+        "supporting_source_ids": [
+          "S3",
+          "S12"
+        ],
+        "evidence_explanation": "Sources outline festival dates and transport coordination/advance ticket reservation notices, but lack retail sales, revenue, or business sentiment metrics.",
+        "limitations": "No direct commercial surveys or financial performance reports are provided."
+      },
+      {
+        "state": "Telangana",
+        "sentiment": "Insufficient Evidence",
+        "confidence": "Low",
+        "supporting_source_ids": [
+          "S31",
+          "S32"
+        ],
+        "evidence_explanation": "Available evidence establishes festival timing and cultural customs without commercial performance data.",
+        "limitations": "Absence of economic indicators or merchant sentiment surveys."
+      },
+      {
+        "state": "Tamil Nadu",
+        "sentiment": "Insufficient Evidence",
+        "confidence": "Low",
+        "supporting_source_ids": [
+          "S46"
+        ],
+        "evidence_explanation": "Transport service allocations (e.g., special bus operations) indicate operational planning for holiday travel rather than verified retail sales growth.",
+        "limitations": "Transport data cannot be equated to commercial revenue performance."
+      },
+      {
+        "state": "Kerala",
+        "sentiment": "Insufficient Evidence",
+        "confidence": "Low",
+        "supporting_source_ids": [
+          "S47",
+          "S51"
+        ],
+        "evidence_explanation": "Commodity pricing snapshots (e.g., coconut wholesale rates) show mixed historical trends without direct festival commercial performance measurements.",
+        "limitations": "General agricultural commodity quotes do not measure festival economic sentiment."
+      },
+      {
+        "state": "Karnataka",
+        "sentiment": "Insufficient Evidence",
+        "confidence": "Low",
+        "supporting_source_ids": [
+          "S60",
+          "S70"
+        ],
+        "evidence_explanation": "Sources detail festival dates and traditional recipes (Ellu Bella), omitting financial performance indicators.",
+        "limitations": "Cultural and calendar data only."
+      }
+    ]
+  },
+  "historical_comparison": [
+    {
+      "statistic": "Tamil Nadu Transport Department operated over 34,000 buses (including 22,796 from Chennai) for the Pongal festival period in January 2026.",
+      "geographical_coverage": "Tamil Nadu / Chennai",
+      "year": "2026",
+      "supporting_source_ids": [
+        "S46"
+      ],
+      "distinctions": "Represents planned public transport operational metrics for the 2026 festival season, not retail sales or financial revenue."
+    }
+  ],
+  "2027_outlook": [
+    {
+      "state": "Tamil Nadu",
+      "sector": "Transport and Travel",
+      "observation": "High demand for public and private transport is projected due to the 2027 festival dates falling around mid-January, requiring early passenger planning and reservation checks.",
+      "supporting_source_ids": [
+        "S38",
+        "S44"
+      ],
+      "confidence": "Medium",
+      "explanation": "Consistent historical travel surges during Pongal indicate that advance bookings and transport crowding will occur.",
+      "limitations": "Operational planning projections do not imply specific commercial revenue growth for retail sectors."
+    }
+  ],
+  "source_quality_assessment": [
+    {
+      "source_id": "S1",
+      "title": "Pongal 2027: Date, ritual & Tamil Harvest festival",
+      "publisher": "Hrdyam",
+      "source_type": "Blog",
+      "relevant_state": "Tamil Nadu",
+      "relevance": "Provides cultural background and dates for Pongal 2027.",
+      "reliability": "Low",
+      "supported_claims": [
+        "Thai Pongal main day falls on January 15, 2027."
+      ],
+      "limitations": "Blog format; lacks official economic data."
+    },
+    {
+      "source_id": "S2",
+      "title": "Pongal 2027 in India",
+      "publisher": "Time and Date",
+      "source_type": "Commercial website",
+      "relevant_state": "Andhra Pradesh",
+      "relevance": "Outlines holiday status and festival practices.",
+      "reliability": "Medium",
+      "supported_claims": [
+        "Pongal is observed as an optional/restricted holiday."
+      ],
+      "limitations": "General reference site; lacks state-specific economic metrics."
+    },
+    {
+      "source_id": "S3",
+      "title": "CALENDAR 2027 - Andhra Pradesh High Court",
+      "publisher": "Andhra Pradesh High Court",
+      "source_type": "Official government source",
+      "relevant_state": "Andhra Pradesh",
+      "relevance": "Provides judicial calendar dates for festival observances.",
+      "reliability": "High",
+      "supported_claims": [
+        "Bhogi on Jan 14, Sankranti on Jan 15, and Kanuma on Jan 16, 2027."
+      ],
+      "limitations": "Judicial calendar; does not represent executive government holiday notifications for all commercial sectors."
+    },
+    {
+      "source_id": "S4",
+      "title": "Agmarknet in India and Tamil Nadu 25.ppt",
+      "publisher": "SlideShare",
+      "source_type": "Blog",
+      "relevant_state": "Tamil Nadu",
+      "relevance": "Describes Agmarknet objectives.",
+      "reliability": "Low",
+      "supported_claims": [
+        "Agmarknet collects and disseminates agricultural market information."
+      ],
+      "limitations": "User-uploaded presentation."
+    },
+    {
+      "source_id": "S5",
+      "title": "AGMARKNET | District Datia, Government of Madhya Pradesh | India",
+      "publisher": "District Administration Datia",
+      "source_type": "Official government source",
+      "relevant_state": "Andhra Pradesh",
+      "relevance": "Explains Agmarknet portal functionality.",
+      "reliability": "Medium",
+      "supported_claims": [
+        "Agmarknet links wholesale agricultural markets for price dissemination."
+      ],
+      "limitations": "General portal description, not specific to 2027 festival sales."
+    },
+    {
+      "source_id": "S6",
+      "title": "vijayawada Mandi Rates Today",
+      "publisher": "Hello Kisaan",
+      "source_type": "Commercial website",
+      "relevant_state": "Andhra Pradesh",
+      "relevance": "Displays agricultural commodity prices for Vijayawada APMC.",
+      "reliability": "Medium",
+      "supported_claims": [
+        "Provides daily market snapshots for APMC commodities."
+      ],
+      "limitations": "Price aggregator snapshot; does not measure festival economic growth."
+    },
+    {
+      "source_id": "S7",
+      "title": "guntur Mandi Rates Today",
+      "publisher": "Hello Kisaan",
+      "source_type": "Commercial website",
+      "relevant_state": "Andhra Pradesh",
+      "relevance": "Displays Guntur APMC mandi rates.",
+      "reliability": "Medium",
+      "supported_claims": [
+        "Lists wholesale prices for dry chillies and commodities."
+      ],
+      "limitations": "Snapshot data; not direct evidence of festival retail sales."
+    },
+    {
+      "source_id": "S8",
+      "title": "About Us - Agmarknet",
+      "publisher": "Agmarknet",
+      "source_type": "Official agricultural/market source",
+      "relevant_state": "Andhra Pradesh",
+      "relevance": "Provides background on APMC onboarding.",
+      "reliability": "High",
+      "supported_claims": [
+        "Over 4000 APMCs are on boarded on the portal."
+      ],
+      "limitations": "General system information."
+    },
+    {
+      "source_id": "S9",
+      "title": "Makar Sankranti 2027 Date (15 Jan): Lohri, Pongal & Wishes",
+      "publisher": "Retales",
+      "source_type": "Commercial website",
+      "relevant_state": "Andhra Pradesh",
+      "relevance": "Provides marketing calendar and festival dates for 2027.",
+      "reliability": "Medium",
+      "supported_claims": [
+        "Makar Sankranti/Pongal 2027 date overview."
+      ],
+      "limitations": "Commercial content planning blog."
+    },
+    {
+      "source_id": "S10",
+      "title": "For a change on Facebook: 'Village Life - Festival Vibes...'",
+      "publisher": "Facebook",
+      "source_type": "Social media",
+      "relevant_state": "Andhra Pradesh",
+      "relevance": "Illustrates cultural perceptions of Sankranti.",
+      "reliability": "Low",
+      "supported_claims": [
+        "General cultural traditions of Sankranti in Andhra Pradesh."
+      ],
+      "limitations": "Unverified social media post."
+    },
+    {
+      "source_id": "S11",
+      "title": "Andhra Pradesh Medical Council (APMC)",
+      "publisher": "The New Indian Express",
+      "source_type": "Established news organization",
+      "relevant_state": "Andhra Pradesh",
+      "relevance": "Not relevant to festival economics (discusses medical council elections).",
+      "reliability": "Not Relevant",
+      "supported_claims": [],
+      "limitations": "Irrelevant acronym match ('APMC' as Medical Council)."
+    },
+    {
+      "source_id": "S12",
+      "title": "Visakhapatnam Jn on Facebook: 'Get Ready to Celebrate Sankranti 2027!'",
+      "publisher": "Visakhapatnam Railway Station (Facebook)",
+      "source_type": "Social media",
+      "relevant_state": "Andhra Pradesh",
+      "relevance": "Indicates railway advance reservation planning for Sankranti 2027.",
+      "reliability": "Medium",
+      "supported_claims": [
+        "Advance reservation periods open for Sankranti 2027 festival travel."
+      ],
+      "limitations": "Transport notification, not commercial retail sales data."
+    },
+    {
+      "source_id": "S13",
+      "title": "Economic Survey 2022-23",
+      "publisher": "Government of Himachal Pradesh",
+      "source_type": "Official government source",
+      "relevant_state": "Andhra Pradesh",
+      "relevance": "Irrelevant state document (Himachal Pradesh).",
+      "reliability": "Not Relevant",
+      "supported_claims": [],
+      "limitations": "Wrong state."
+    },
+    {
+      "source_id": "S14",
+      "title": "APMC",
+      "publisher": "Tavily Knowledge Base",
+      "source_type": "Commercial website",
+      "relevant_state": "Andhra Pradesh",
+      "relevance": "Irrelevant business entity profile (South African management consultancy).",
+      "reliability": "Not Relevant",
+      "supported_claims": [],
+      "limitations": "Irrelevant entity match."
+    },
+    {
+      "source_id": "S15",
+      "title": "AP Government Releases 2027 Holiday Calendar | ZEE Telugu News",
+      "publisher": "YouTube",
+      "source_type": "Other",
+      "relevant_state": "Andhra Pradesh",
+      "relevance": "References 2027 holiday calendar release.",
+      "reliability": "Medium",
+      "supported_claims": [
+        "Andhra Pradesh government released holiday calendar for 2027."
+      ],
+      "limitations": "Video summary snippet."
+    },
+    {
+      "source_id": "S16",
+      "title": "Classroom Study Material",
+      "publisher": "Vision IAS",
+      "source_type": "Academic/research source",
+      "relevant_state": "Andhra Pradesh",
+      "relevance": "General agribusiness incubator reference; not festival specific.",
+      "reliability": "Not Relevant",
+      "supported_claims": [],
+      "limitations": "Irrelevant general study material."
+    },
+    {
+      "source_id": "S17",
+      "title": "Sankranti in Andhra Pradesh in 2027 | Office Holidays",
+      "publisher": "Office Holidays",
+      "source_type": "Commercial website",
+      "relevant_state": "Andhra Pradesh",
+      "relevance": "Lists regional holiday status for Sankranti in Andhra Pradesh.",
+      "reliability": "Medium",
+      "supported_claims": [
+        "Sankranti is observed as a regional holiday in Andhra Pradesh."
+      ],
+      "limitations": "Secondary holiday listing site."
+    },
+    {
+      "source_id": "S18",
+      "title": "Sankranti, Lohri, Bihu and beyond: Tracing the harvest celebrations of India",
+      "publisher": "The Times of India",
+      "source_type": "Established news organization",
+      "relevant_state": "Andhra Pradesh",
+      "relevance": "Provides cultural overview of mid-January harvest festivals.",
+      "reliability": "High",
+      "supported_claims": [
+        "Mid-January harvest celebrations share agricultural and astronomical roots."
+      ],
+      "limitations": "General cultural article without financial statistics."
+    },
+    {
+      "source_id": "S19",
+      "title": "Makar Sankranti and Pongal | India's January Harvest Festival",
+      "publisher": "Indo no Mori",
+      "source_type": "Commercial website",
+      "relevant_state": "Telangana",
+      "relevance": "Outlines central government holiday lists and festival dates for 2027.",
+      "reliability": "Medium",
+      "supported_claims": [
+        "Central holiday list notes January 14 and 15 for Sankranti/Pongal observances."
+      ],
+      "limitations": "Promotional commercial blog context."
+    },
+    {
+      "source_id": "S20",
+      "title": "How India Celebrates Makar Sankranti",
+      "publisher": "Bharat Articles",
+      "source_type": "Blog",
+      "relevant_state": "Telangana",
+      "relevance": "Describes pan-Indian harvest festival traditions.",
+      "reliability": "Low",
+      "supported_claims": [
+        "Festival is celebrated across states with diverse regional names."
+      ],
+      "limitations": "General summary blog."
+    },
+    {
+      "source_id": "S21",
+      "title": "Sankranti Festival 2026 Telugu States...",
+      "publisher": "Sakshi Post",
+      "source_type": "Established news organization",
+      "relevant_state": "Telangana",
+      "relevance": "Details multi-day celebrations in Telugu states.",
+      "reliability": "Medium",
+      "supported_claims": [
+        "Festival observed over Bhogi, Makara Sankranti, and Kanuma."
+      ],
+      "limitations": "Dated for 2026 reference."
+    },
+    {
+      "source_id": "S22",
+      "title": "Sankranti Festival 2026 Telugu States... (Duplicate of S21)",
+      "publisher": "Sakshi Post",
+      "source_type": "Established news organization",
+      "relevant_state": "Telangana",
+      "relevance": "Duplicate source.",
+      "reliability": "Not Relevant",
+      "supported_claims": [],
+      "limitations": "Duplicate URL/content."
+    },
+    {
+      "source_id": "S23",
+      "title": "Agricultural Marketing in India – Reforms...",
+      "publisher": "MANAGE",
+      "source_type": "Academic/research source",
+      "relevant_state": "Telangana",
+      "relevance": "Provides macro agricultural marketing background.",
+      "reliability": "High",
+      "supported_claims": [
+        "Overview of agricultural marketing reforms and systems in India."
+      ],
+      "limitations": "Academic text; not specific to festival retail trends."
+    },
+    {
+      "source_id": "S24",
+      "title": "Telangana Mandi Bhav Today — Live APMC Rates",
+      "publisher": "TryToolsy",
+      "source_type": "Commercial website",
+      "relevant_state": "Telangana",
+      "relevance": "Provides directory of Telangana APMC mandis.",
+      "reliability": "Medium",
+      "supported_claims": [
+        "Lists regulated trading yards and commodity rates across districts."
+      ],
+      "limitations": "Market price aggregator."
+    },
+    {
+      "source_id": "S25",
+      "title": "Final Report - Directorate of Marketing & Inspection (DMI)",
+      "publisher": "Government of India",
+      "source_type": "Official agricultural/market source",
+      "relevant_state": "Telangana",
+      "relevance": "Committee report on agricultural marketing reforms.",
+      "reliability": "High",
+      "supported_claims": [
+        "Details agricultural marketing reform frameworks."
+      ],
+      "limitations": "Policy document, not festival commerce data."
+    },
+    {
+      "source_id": "S26",
+      "title": "hyderabad-(f&v) Mandi Rates Today",
+      "publisher": "Hello Kisaan",
+      "source_type": "Commercial website",
+      "relevant_state": "Telangana",
+      "relevance": "Lists Hyderabad F&V mandi prices.",
+      "reliability": "Medium",
+      "supported_claims": [
+        "Daily mandi price snapshot."
+      ],
+      "limitations": "Snapshot data."
+    },
+    {
+      "source_id": "S27",
+      "title": "Agmark - Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "Commercial website",
+      "relevant_state": "Telangana",
+      "relevance": "Explains AGMARK certification standards.",
+      "reliability": "Medium",
+      "supported_claims": [
+        "AGMARK certification background and DMI oversight."
+      ],
+      "limitations": "Secondary encyclopedia source."
+    },
+    {
+      "source_id": "S28",
+      "title": "Maize Mandi prices in Telangana",
+      "publisher": "Agriplus.in",
+      "source_type": "Commercial website",
+      "relevant_state": "Telangana",
+      "relevance": "Provides maize mandi price listings.",
+      "reliability": "Medium",
+      "supported_claims": [
+        "Regional APMC market price listings."
+      ],
+      "limitations": "Aggregator data."
+    },
+    {
+      "source_id": "S29",
+      "title": "APMC Latest News, APMC News | Telangana Today",
+      "publisher": "Telangana Today",
+      "source_type": "Established news organization",
+      "relevant_state": "Telangana",
+      "relevance": "General news tag page; not specific to Sankranti business.",
+      "reliability": "Low",
+      "supported_claims": [],
+      "limitations": "General tag archive."
+    },
+    {
+      "source_id": "S30",
+      "title": "Agmarknet Portal | National Portal of India",
+      "publisher": "Government of India",
+      "source_type": "Official government source",
+      "relevant_state": "Telangana",
+      "relevance": "Links to Agmarknet service details.",
+      "reliability": "High",
+      "supported_claims": [
+        "National portal service directory entry."
+      ],
+      "limitations": "Landing page."
+    },
+    {
+      "source_id": "S31",
+      "title": "Makar Sankranti 2027 — Friday 15 January",
+      "publisher": "Nitya Panchangam",
+      "source_type": "Panchang/almanac",
+      "relevant_state": "Telangana",
+      "relevance": "Provides panchang timings and muhurat for 2027.",
+      "reliability": "High",
+      "supported_claims": [
+        "Makar Sankranti 2027 falls on Friday, January 15, 2027; details Punya Kaal timings."
+      ],
+      "limitations": "Almanac/astrological data; does not establish official state holiday notifications."
+    },
+    {
+      "source_id": "S32",
+      "title": "Makar Sankranti 2027 date, with Pongal and Lohri dates",
+      "publisher": "National Diaries",
+      "source_type": "Commercial website",
+      "relevant_state": "Telangana",
+      "relevance": "Summarizes 2027 festival dates across calendars.",
+      "reliability": "Medium",
+      "supported_claims": [
+        "Compares panchangs and central government restricted holiday dates for 2027."
+      ],
+      "limitations": "Secondary aggregator."
+    },
+    {
+      "source_id": "S33",
+      "title": "When is Pongal & Makar Sankranti 2027?",
+      "publisher": "Namaste Community",
+      "source_type": "Commercial website",
+      "relevant_state": "Telangana",
+      "relevance": "Describes festival customs and overseas community celebrations.",
+      "reliability": "Medium",
+      "supported_claims": [
+        "Details 4-day Pongal customs and regional Sankranti names."
+      ],
+      "limitations": "General cultural guide."
+    },
+    {
+      "source_id": "S34",
+      "title": "Telangana Holidays List for 2025",
+      "publisher": "Greytip",
+      "source_type": "Commercial website",
+      "relevant_state": "Telangana",
+      "relevance": "Outlines historical 2025 holiday lists.",
+      "reliability": "Not Relevant",
+      "supported_claims": [],
+      "limitations": "Outdated year (2025)."
+    },
+    {
+      "source_id": "S35",
+      "title": "Telangana Holidays List for 2025 (Duplicate of S34)",
+      "publisher": "GreyHR",
+      "source_type": "Commercial website",
+      "relevant_state": "Telangana",
+      "relevance": "Duplicate source.",
+      "reliability": "Not Relevant",
+      "supported_claims": [],
+      "limitations": "Duplicate URL/content and outdated year."
+    },
+    {
+      "source_id": "S36",
+      "title": "Sankranti 2025: State-Wise Holidays...",
+      "publisher": "Sakshi Post",
+      "source_type": "Established news organization",
+      "relevant_state": "Telangana",
+      "relevance": "Reports on 2025 holiday announcements.",
+      "reliability": "Not Relevant",
+      "supported_claims": [],
+      "limitations": "Outdated year (2025)."
+    },
+    {
+      "source_id": "S37",
+      "title": "Makar Sankranti social media plan 2027",
+      "publisher": "Postify",
+      "source_type": "Commercial website",
+      "relevant_state": "Tamil Nadu",
+      "relevance": "Provides marketing planning guidelines for 2027 festival campaigns.",
+      "reliability": "Medium",
+      "supported_claims": [
+        "Outlines dates and campaign timing for 2027 festival marketing."
+      ],
+      "limitations": "Marketing advice blog."
+    },
+    {
+      "source_id": "S38",
+      "title": "Pongal 2027 Tamil Nadu Travel Guide",
+      "publisher": "WanderLust Blog",
+      "source_type": "Blog",
+      "relevant_state": "Tamil Nadu",
+      "relevance": "Outlines travel tips and 4-day customs for Pongal 2027.",
+      "reliability": "Low",
+      "supported_claims": [
+        "Transportation and travel routes experience high demand during Pongal."
+      ],
+      "limitations": "Travel blog."
+    },
+    {
+      "source_id": "S39",
+      "title": "Pongal 2027 Dates: Bhogi 14 Jan, Thai Pongal 15 Jan",
+      "publisher": "Dr. R.P. Sharma Blog",
+      "source_type": "Panchang/almanac",
+      "relevant_state": "Tamil Nadu",
+      "relevance": "Details astrological calculations for Pongal 2027.",
+      "reliability": "Medium",
+      "supported_claims": [
+        "Thai Pongal falls on Friday, January 15, 2027."
+      ],
+      "limitations": "Astrological blog."
+    },
+    {
+      "source_id": "S40",
+      "title": "Pongal in India 2027 - Facebook",
+      "publisher": "Facebook",
+      "source_type": "Social media",
+      "relevant_state": "Tamil Nadu",
+      "relevance": "Brief mentions of cultural events.",
+      "reliability": "Low",
+      "supported_claims": [],
+      "limitations": "Social media Q&A snippet."
+    },
+    {
+      "source_id": "S41",
+      "title": "Website of Agmarknet | Research & Marketing",
+      "publisher": "Government of India",
+      "source_type": "Official government source",
+      "relevant_state": "Tamil Nadu",
+      "relevance": "National portal entry describing Agmarknet marketing research features.",
+      "reliability": "High",
+      "supported_claims": [
+        "Provides market profile and commodity pricing data access."
+      ],
+      "limitations": "Portal description."
+    },
+    {
+      "source_id": "S42",
+      "title": "Pongal 2027 Government Holidays",
+      "publisher": "Facebook",
+      "source_type": "Social media",
+      "relevant_state": "Tamil Nadu",
+      "relevance": "General social media holiday mention.",
+      "reliability": "Low",
+      "supported_claims": [],
+      "limitations": "Unverified social media snippet."
+    },
+    {
+      "source_id": "S43",
+      "title": "Tamil Nadu Festival Marketing Calendar 2027",
+      "publisher": "KiwiTri",
+      "source_type": "Commercial website",
+      "relevant_state": "Tamil Nadu",
+      "relevance": "Outlines business planning and lead times for Tamil Nadu festivals.",
+      "reliability": "Medium",
+      "supported_claims": [
+        "Businesses in Tamil Nadu time textile and sweet promotions weeks ahead of Pongal."
+      ],
+      "limitations": "Marketing strategy blog."
+    },
+    {
+      "source_id": "S44",
+      "title": "Pongal 2027 Tamil Nadu: A Visitor's Guide",
+      "publisher": "South Indian Routes",
+      "source_type": "Blog",
+      "relevant_state": "Tamil Nadu",
+      "relevance": "Describes festival timeline and travel impacts.",
+      "reliability": "Low",
+      "supported_claims": [
+        "Pongal creates higher transport and lodging demand in key towns."
+      ],
+      "limitations": "Travel guide blog."
+    },
+    {
+      "source_id": "S45",
+      "title": "Pongal January 2027",
+      "publisher": "Facebook",
+      "source_type": "Social media",
+      "relevant_state": "Tamil Nadu",
+      "relevance": "General social media post.",
+      "reliability": "Not Relevant",
+      "supported_claims": [],
+      "limitations": "Unverified social media snippet."
+    },
+    {
+      "source_id": "S46",
+      "title": "T.N. Transport department to operate over 22,700 buses from Chennai for Pongal",
+      "publisher": "The Hindu",
+      "source_type": "Established news organization",
+      "relevant_state": "Tamil Nadu",
+      "relevance": "Reports transport department service planning for Pongal.",
+      "reliability": "High",
+      "supported_claims": [
+        "Transport department plans extensive special bus operations from Chennai for festival travel."
+      ],
+      "limitations": "Covers operational transport planning from a previous year (2026), not retail sales."
+    },
+    {
+      "source_id": "S47",
+      "title": "Festival Calendar of Kerala | Kerala Tourism",
+      "publisher": "Kerala Tourism",
+      "source_type": "Official tourism source",
+      "relevant_state": "Kerala",
+      "relevance": "Lists official tourism and temple festival dates in Kerala for January 2027.",
+      "reliability": "High",
+      "supported_claims": [
+        "Details January 2027 temple festivals in Kerala (e.g., Kanjiramattom, Thaipooyam)."
+      ],
+      "limitations": "Does not list Sankranti or Pongal harvest festivals."
+    },
+    {
+      "source_id": "S48",
+      "title": "Indian arts and cultural association on Facebook: 'SANKRANTI • PONGAL • LOHRI 2027'",
+      "publisher": "Indian Art and Culture Association (Facebook)",
+      "source_type": "Social media",
+      "relevant_state": "Kerala",
+      "relevance": "Irrelevant diaspora event (Sunnyvale, California, USA).",
+      "reliability": "Not Relevant",
+      "supported_claims": [],
+      "limitations": "Overseas diaspora event in the USA."
+    },
+    {
+      "source_id": "S49",
+      "title": "How to Access the Agmarknet API for Mandi Prices",
+      "publisher": "Farmonaut",
+      "source_type": "Commercial website",
+      "relevant_state": "Kerala",
+      "relevance": "Describes technical API access to Agmarknet data.",
+      "reliability": "Medium",
+      "supported_claims": [
+        "Agmarknet API provides digital access to mandi pricing data."
+      ],
+      "limitations": "Tech integration blog."
+    },
+    {
+      "source_id": "S50",
+      "title": "Yangra | Hinduism for Modern Life on Instagram",
+      "publisher": "Instagram",
+      "source_type": "Social media",
+      "relevant_state": "Kerala",
+      "relevance": "App promotional post for festival reminders.",
+      "reliability": "Low",
+      "supported_claims": [],
+      "limitations": "Social media marketing post."
+    },
+    {
+      "source_id": "S51",
+      "title": "Coconut wholesale for Pongal 2027: dates, prices | Keraline",
+      "publisher": "Keraline Exports",
+      "source_type": "Commercial website",
+      "relevant_state": "Kerala",
+      "relevance": "Discusses coconut wholesale pricing and market trends for Pongal sourcing.",
+      "reliability": "Medium",
+      "supported_claims": [
+        "Dehusked coconut sold at ₹4,600 to ₹6,500 a quintal across select Kerala markets in late 2026."
+      ],
+      "limitations": "Wholesale export blog; notes price volatility varies annually."
+    },
+    {
+      "source_id": "S52",
+      "title": "Volume I _Cover_Page _AIDIS _SAS_2026",
+      "publisher": "National Statistics Office, MoSPI",
+      "source_type": "Official government source",
+      "relevant_state": "Kerala",
+      "relevance": "Outlines methodology for NSS 81st round Debt and Investment survey.",
+      "reliability": "High",
+      "supported_claims": [
+        "NSS 81st round covers situation assessment of agricultural households."
+      ],
+      "limitations": "Macro statistical survey methodology document."
+    },
+    {
+      "source_id": "S53",
+      "title": "ANNUAL PLAN PROPOSALS 2025-26",
+      "publisher": "State Planning Board, Kerala",
+      "source_type": "Official government source",
+      "relevant_state": "Kerala",
+      "relevance": "State budget and planning document for Kerala.",
+      "reliability": "High",
+      "supported_claims": [
+        "Details Kerala's annual plan outlay and sectoral priorities."
+      ],
+      "limitations": "Macroeconomic plan; not festival retail specific."
+    },
+    {
+      "source_id": "S54",
+      "title": "South India Festival Marketing Calendar 2027 | Zapplr Media",
+      "publisher": "Zapplr Media",
+      "source_type": "Commercial website",
+      "relevant_state": "Kerala",
+      "relevance": "Highlights the necessity of regional festival marketing calendars across Southern states.",
+      "reliability": "Medium",
+      "supported_claims": [
+        "South Indian markets operate on distinct regional festival timelines rather than a unified national Diwali schedule."
+      ],
+      "limitations": "Marketing agency blog."
+    },
+    {
+      "source_id": "S55",
+      "title": "2027 Makar Sankranti, Pongal Date and Time for Thiruvananthapuram",
+      "publisher": "Drik Panchang",
+      "source_type": "Panchang/almanac",
+      "relevant_state": "Kerala",
+      "relevance": "Provides Punya Kaal timing for Thiruvananthapuram, Kerala.",
+      "reliability": "High",
+      "supported_claims": [
+        "Computes local auspicious timings for Sankranti in Thiruvananthapuram."
+      ],
+      "limitations": "Astronomical panchang data."
+    },
+    {
+      "source_id": "S56",
+      "title": "Makar Sankranti & Pongal 2027: Date, Regional Names & Rituals",
+      "publisher": "SacredCal",
+      "source_type": "Commercial website",
+      "relevant_state": "Kerala",
+      "relevance": "Overview of solar calendar festival dates.",
+      "reliability": "Medium",
+      "supported_claims": [
+        "Makar Sankranti is a solar-tracked festival occurring in mid-January."
+      ],
+      "limitations": "General festival guide."
+    },
+    {
+      "source_id": "S57",
+      "title": "kerala-development-report_2026.pdf",
+      "publisher": "Kerala State Planning Board",
+      "source_type": "Official government source",
+      "relevant_state": "Kerala",
+      "relevance": "Comprehensive development report for Kerala.",
+      "reliability": "High",
+      "supported_claims": [
+        "Macroeconomic and sectoral overview of Kerala's economy."
+      ],
+      "limitations": "General state economic report."
+    },
+    {
+      "source_id": "S58",
+      "title": "Pongal 2027: Dates, History & Celebration Guide",
+      "publisher": "Remitly",
+      "source_type": "Commercial website",
+      "relevant_state": "Kerala",
+      "relevance": "Outlines Pongal traditions and dates for 2027.",
+      "reliability": "Medium",
+      "supported_claims": [
+        "Pongal 2027 spans January 14 to 17, 2027."
+      ],
+      "limitations": "Remittance service lifestyle blog."
+    },
+    {
+      "source_id": "S59",
+      "title": "Sankranti & Pongal 2027 Dates Worldwide",
+      "publisher": "Hithokthi",
+      "source_type": "Panchang/almanac",
+      "relevant_state": "Kerala",
+      "relevance": "Provides international and domestic dates for Sankranti/Pongal 2027.",
+      "reliability": "Medium",
+      "supported_claims": [
+        "Lists global and Indian time zones for the Sun's entry into Makara."
+      ],
+      "limitations": "Almanac guide."
+    },
+    {
+      "source_id": "S60",
+      "title": "Makar Sankranti 2027 in Karnataka: Date, Punya Kala & Muhurat",
+      "publisher": "Karnataka Calendar",
+      "source_type": "Panchang/almanac",
+      "relevant_state": "Karnataka",
+      "relevance": "Provides official Karnataka government holiday verification and muhurat details for 2027.",
+      "reliability": "High",
+      "supported_claims": [
+        "Karnataka government 2027 holiday list lists January 15 as Makara Sankranti Festival."
+      ],
+      "limitations": "Calendar reference guide."
+    },
+    {
+      "source_id": "S61",
+      "title": "2027 Makar Sankranti, Pongal Date and Time for French Rocks, Karnataka",
+      "publisher": "Drik Panchang",
+      "source_type": "Panchang/almanac",
+      "relevant_state": "Karnataka",
+      "relevance": "Provides specific panchang Phalam and muhurat for Karnataka locations.",
+      "reliability": "High",
+      "supported_claims": [
+        "Astronomical transit and Punya Kala timings for Karnataka in January 2027."
+      ],
+      "limitations": "Astrological panchang data."
+    },
+    {
+      "source_id": "S62",
+      "title": "Pongal Festival Celebrations: Harvest, Traditions, and Delicious Recipes",
+      "publisher": "StayVista Journal",
+      "source_type": "Commercial website",
+      "relevant_state": "Karnataka",
+      "relevance": "Summarizes South Indian festival dates and travel potential for 2027.",
+      "reliability": "Medium",
+      "supported_claims": [
+        "2027 calendar creates a four-day weekend window across mid-January for South India."
+      ],
+      "limitations": "Hospitality blog."
+    },
+    {
+      "source_id": "S63",
+      "title": "2027 Makar Sankranti, Pongal Date and Time for Bengaluru, Karnataka",
+      "publisher": "Drik Panchang",
+      "source_type": "Panchang/almanac",
+      "relevant_state": "Karnataka",
+      "relevance": "Provides Bengaluru specific panchang calculations for January 2027.",
+      "reliability": "High",
+      "supported_claims": [
+        "Makar Sankranti Punya Kaal muhurta for Bengaluru on January 15, 2027."
+      ],
+      "limitations": "Almanac data."
+    },
+    {
+      "source_id": "S64",
+      "title": "Pongal 2027: Date, Panchang & Significance",
+      "publisher": "Festive Dates",
+      "source_type": "Commercial website",
+      "relevant_state": "Karnataka",
+      "relevance": "Outlines festival traditions and panchang variations.",
+      "reliability": "Medium",
+      "supported_claims": [
+        "Details Tamil 4-day harvest festival traditions."
+      ],
+      "limitations": "General reference site."
+    },
+    {
+      "source_id": "S65",
+      "title": "India.gov.in | National Portal India",
+      "publisher": "Government of India",
+      "source_type": "Official government source",
+      "relevant_state": "Karnataka",
+      "relevance": "National portal category index.",
+      "reliability": "High",
+      "supported_claims": [
+        "Government web portal directory."
+      ],
+      "limitations": "General landing page."
+    },
+    {
+      "source_id": "S66",
+      "title": "Study on Market Structure and Efficiency in Karnataka",
+      "publisher": "AgEcon Search",
+      "source_type": "Academic/research source",
+      "relevant_state": "Karnataka",
+      "relevance": "Analyzes vegetable market structure in major Karnataka markets.",
+      "reliability": "High",
+      "supported_claims": [
+        "Examines market efficiency in major APMCs (Bengaluru, Hubballi, Belagavi, Mysuru)."
+      ],
+      "limitations": "Academic study; not specific to 2027 festival transactions."
+    },
+    {
+      "source_id": "S67",
+      "title": "ANALYSIS OF THE APMC MARKET AGRICULTURE REVENUE IN KARNATAKA",
+      "publisher": "Iterative International Publishers (IIP Series)",
+      "source_type": "Academic/research source",
+      "relevant_state": "Karnataka",
+      "relevance": "Analyzes agricultural revenue trends across Karnataka APMCs.",
+      "reliability": "High",
+      "supported_claims": [
+        "Examines historical APMC agricultural revenue growth and price/quantity volatility in Karnataka."
+      ],
+      "limitations": "Academic paper published in 2023/2024; does not provide real-time 2027 festival sales forecasts."
+    },
+    {
+      "source_id": "S68",
+      "title": "The APMC wholesale vegetable market is once again bustling...",
+      "publisher": "Mera Belgaum (Facebook)",
+      "source_type": "Social media",
+      "relevant_state": "Karnataka",
+      "relevance": "Video snippet regarding Belagavi APMC vegetable market revival.",
+      "reliability": "Low",
+      "supported_claims": [
+        "Belagavi APMC wholesale market activity reporting."
+      ],
+      "limitations": "Social media video post."
+    },
+    {
+      "source_id": "S69",
+      "title": "AGMARKNET: Enhancing Market Information for Indian Farmers",
+      "publisher": "Agriculture.Institute",
+      "source_type": "Academic/research source",
+      "relevant_state": "Karnataka",
+      "relevance": "Explains AGMARKNET network structure.",
+      "reliability": "Medium",
+      "supported_claims": [
+        "AGMARKNET collects commodity prices and arrival data from wholesale mandis."
+      ],
+      "limitations": "Educational overview."
+    },
+    {
+      "source_id": "S70",
+      "title": "Sankranti Sweets of South India: Ellu Bella and More",
+      "publisher": "World of Mysore Pak",
+      "source_type": "Commercial website",
+      "relevant_state": "Karnataka",
+      "relevance": "Details traditional Sankranti sweets and gifting timelines in Karnataka.",
+      "reliability": "Medium",
+      "supported_claims": [
+        "Ellu Bella and Sakkare Achchu are key traditional items in Karnataka shared during Sankranti."
+      ],
+      "limitations": "Commercial confectionery blog."
+    },
+    {
+      "source_id": "S71",
+      "title": "KSAMD - Department of Agricultural Marketing, Government of Karnataka",
+      "publisher": "Government of Karnataka",
+      "source_type": "Official government source",
+      "relevant_state": "Karnataka",
+      "relevance": "Official portal for Karnataka Department of Agricultural Marketing and APMC services.",
+      "reliability": "High",
+      "supported_claims": [
+        "Provides official gateway for APMC regulatory services, e-Nam integration, and market data in Karnataka."
+      ],
+      "limitations": "Portal landing page; does not explicitly publish 2027 festival sales figures."
+    },
+    {
+      "source_id": "S72",
+      "title": "Pongal 2027 Karnataka",
+      "publisher": "Facebook",
+      "source_type": "Social media",
+      "relevant_state": "Karnataka",
+      "relevance": "Incorrectly lists Pongal date in March 2027.",
+      "reliability": "Low",
+      "supported_claims": [],
+      "limitations": "Demonstrably erroneous social media post (claims Pongal is in March 2027)."
+    },
+    {
+      "source_id": "S73",
+      "title": "Economic Survey 2025-26",
+      "publisher": "Government of Karnataka",
+      "source_type": "Official government source",
+      "relevant_state": "Karnataka",
+      "relevance": "State economic survey detailing GSDP and agricultural resilience.",
+      "reliability": "High",
+      "supported_claims": [
+        "Karnataka's GSDP reached Rs. 32.81 lakh crore in 2025-26 with robust agricultural anchoring."
+      ],
+      "limitations": "Macroeconomic survey covering 2025-26; does not provide micro-level festival retail sales data."
+    },
+    {
+      "source_id": "S74",
+      "title": "APMC Market Analysis in Karnataka",
+      "publisher": "Scribd",
+      "source_type": "Commercial website",
+      "relevant_state": "Karnataka",
+      "relevance": "User-uploaded document discussing APMC markets.",
+      "reliability": "Low",
+      "supported_claims": [],
+      "limitations": "Crowdsourced document repository."
+    },
+    {
+      "source_id": "S75",
+      "title": "Makar Sankranti 2027 — Date, Uttarayan, Pongal, Lohri & Complete Regional Guide",
+      "publisher": "Hindu Hub",
+      "source_type": "Commercial website",
+      "relevant_state": "Karnataka",
+      "relevance": "Comprehensive festival guide for Makar Sankranti 2027.",
+      "reliability": "Medium",
+      "supported_claims": [
+        "Makar Sankranti 2027 falls on Friday, January 15, 2027 due to astronomical transit time."
+      ],
+      "limitations": "Secondary spiritual guide."
+    }
+  ],
+  "limitations": [
+    "Absence of direct microeconomic retail sales data, merchant surveys, or quantitative revenue growth metrics for Sankranti/Pongal 2027 across all target states.",
+    "Reliance on calendar, panchang, and transport scheduling data rather than verified commercial performance indices.",
+    "General agricultural market price snapshots (APMC mandi rates) reflect broad seasonal commodity pricing rather than festival-specific commercial demand shifts."
+  ],
+  "overall_findings": {
+    "summary": "The research evidence for Sankranti/Pongal 2027 provides robust chronological and astronomical verification of festival dates across Andhra Pradesh, Telangana, Tamil Nadu, and Karnataka, aligning primary observances on January 14–15, 2027. Cultural traditions, agricultural connections, and travel logistics (such as transport department bus planning) are well-documented. However, verified economic and business sentiment data remain insufficient across all target states.",
+    "strongest_verified_findings": [
+      "Precise astronomical and panchang alignment establishing Makar Sankranti / Thai Pongal main celebrations on Friday, January 15, 2027, preceded by Bhogi on January 14, 2027.",
+      "Official government holiday recognition in Karnataka (January 15, 2027) and high court judicial calendar listings in Andhra Pradesh.",
+      "Extensive documentation of regional cultural traditions, including Muggulu and kite flying in Telugu states, Kolams and Jallikattu in Tamil Nadu, and Ellu Bella distribution in Karnataka."
+    ],
+    "insufficient_evidence_areas": [
+      "Quantitative retail sales growth, consumer spending volumes, and revenue metrics for the 2027 festival season.",
+      "Direct business sentiment surveys or verified merchant profitability reports linked specifically to Sankranti/Pongal 2027.",
+      "State-level commercial impact data for Kerala regarding Sankranti/Pongal (where temple observances like Makaravilakku predominate)."
+    ],
+    "overall_confidence": "Low"
+  }
+}

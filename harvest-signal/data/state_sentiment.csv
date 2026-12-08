@@ -1,0 +1,6 @@
+state,sentiment,confidence,supporting_source_ids,limitations
+Andhra Pradesh,Insufficient Evidence,Low,S3; S12,No direct commercial surveys or financial performance reports are provided.
+Telangana,Insufficient Evidence,Low,S31; S32,Absence of economic indicators or merchant sentiment surveys.
+Tamil Nadu,Insufficient Evidence,Low,S46,Transport data cannot be equated to commercial revenue performance.
+Kerala,Insufficient Evidence,Low,S47; S51,General agricultural commodity quotes do not measure festival economic sentiment.
+Karnataka,Insufficient Evidence,Low,S60; S70,Cultural and calendar data only.

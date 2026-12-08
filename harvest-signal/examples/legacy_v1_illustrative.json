@@ -1,0 +1,96 @@
+{
+  "project": "Sankranthi/Pongal 2027 Market & Sentiment Analysis",
+  "research_period": "2026-12-01 to 2027-01-17",
+  "states_analyzed": [
+    "Andhra Pradesh",
+    "Telangana",
+    "Tamil Nadu",
+    "Kerala",
+    "Karnataka"
+  ],
+  "regional_analysis": [
+    {
+      "state": "Tamil Nadu",
+      "major_regions": [
+        {
+          "name": "Chennai",
+          "classification": "Metropolitan",
+          "sectors": ["Retail", "Clothing", "Electronics", "Transportation"],
+          "cultural_sentiment": "Positive",
+          "business_sentiment": "Positive",
+          "consumer_sentiment": "Positive",
+          "agricultural_sentiment": null,
+          "tourism_sentiment": "Neutral",
+          "confidence_score": 0.85
+        },
+        {
+          "name": "Thanjavur-Delta",
+          "classification": "Agricultural region",
+          "sectors": ["Agriculture", "Sugarcane", "Rice"],
+          "cultural_sentiment": "Positive",
+          "business_sentiment": "Mixed",
+          "consumer_sentiment": "Neutral",
+          "agricultural_sentiment": "Positive",
+          "tourism_sentiment": "Positive",
+          "confidence_score": 0.80
+        }
+      ]
+    },
+    {
+      "state": "Andhra Pradesh",
+      "major_regions": [
+        {
+          "name": "Vijayawada-Guntur",
+          "classification": "Metropolitan",
+          "sectors": ["Retail", "Agriculture", "Transportation"],
+          "cultural_sentiment": "Positive",
+          "business_sentiment": "Positive",
+          "consumer_sentiment": "Positive",
+          "agricultural_sentiment": "Positive",
+          "tourism_sentiment": "Neutral",
+          "confidence_score": 0.78
+        }
+      ]
+    }
+  ],
+  "sector_outlook": {
+    "retail_and_shopping": {
+      "demand_forecast": "High",
+      "primary_drivers": ["Festive discounts", "New product launches", "Migration of labor force"],
+      "risk": "Inflation impact on discretionary spending"
+    },
+    "agriculture": {
+      "harvest_stage": "Paddy harvesting (Kharif/Rabi cycle overlap)",
+      "commodity_focus": ["Paddy", "Sugarcane", "Jaggery"]
+    }
+  },
+  "overall_south_india_outlook": {
+    "summary": "The 2027 festival period indicates a robust shift toward rural consumption driven by successful harvest realizations in the Krishna-Godavari and Cauvery deltas. Urban centers are experiencing high logistical demand due to return migration.",
+    "top_business_opportunities": ["Agro-processing machinery", "Retail textiles", "Logistics services"],
+    "major_risks": ["Supply chain volatility in perishable commodities", "Regional climate variability affecting late harvest"],
+    "methodology": "Aggregated sentiment scoring based on primary agricultural market arrivals (AGMARKNET data) and retail consumer survey trends (Retailers Association of India).",
+    "sentiment_scores": {
+      "cultural": 0.9,
+      "business": 0.45,
+      "consumer": 0.55,
+      "agricultural": 0.35,
+      "tourism": 0.15
+    }
+  },
+  "data_sources": [
+    {
+      "name": "AGMARKNET",
+      "url": "https://agmarknet.gov.in",
+      "category": "Official",
+      "reliability": "High",
+      "type": "Quantitative"
+    },
+    {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com",
+      "category": "Regional news",
+      "reliability": "Moderate",
+      "type": "Qualitative"
+    }
+  ]
+}
